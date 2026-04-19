@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+@import "tailwindcss";
+
+@theme {
+  --color-on-background: #44271c;
+  --color-on-primary-container: #005e17;
+  --color-surface-container-high: #ffdbcf;
+  --color-surface-bright: #fff4f1;
+  --color-tertiary-fixed-dim: #ecb200;
+  --color-on-error: #ffefec;
+  --color-secondary-fixed: #a6d7ff;
+  --color-tertiary-fixed: #fdc003;
+  --color-error-dim: #b92902;
+  --color-inverse-on-surface: #be9384;
+  --color-tertiary-container: #fdc003;
+  --color-on-tertiary: #fff1db;
+  --color-on-surface: #44271c;
+  --color-inverse-primary: #91f78e;
+  --color-outline: #956e60;
+  --color-error-container: #f95630;
+  --color-inverse-surface: #1e0802;
+  --color-on-primary: #d1ffc8;
+  --color-primary-dim: #005d16;
+  --color-surface-tint: #006b1b;
+  --color-surface-container-highest: #ffd3c5;
+  --color-on-tertiary-fixed: #3d2b00;
+  --color-tertiary-dim: #664b00;
+  --color-surface-container-low: #ffede7;
+  --color-on-secondary-fixed-variant: #00567e;
+  --color-on-secondary-container: #004c71;
+  --color-on-error-container: #520c00;
+  --color-primary: #006b1b;
+  --color-secondary: #00618f;
+  --color-on-secondary: #eaf4ff;
+  --color-secondary-fixed-dim: #86cbff;
+  --color-background: #fff4f1;
+  --color-on-secondary-fixed: #003854;
+  --color-primary-fixed: #91f78e;
+  --color-surface-container: #ffe2d9;
+  --color-outline-variant: #d0a394;
+  --color-surface: #fff4f1;
+  --color-on-primary-fixed-variant: #00691a;
+  --color-on-tertiary-container: #553e00;
+  --color-primary-fixed-dim: #83e881;
+  --color-error: #b02500;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface-variant: #775346;
+  --color-on-primary-fixed: #00480f;
+  --color-tertiary: #755700;
+  --color-secondary-dim: #00557d;
+  --color-surface-variant: #ffd3c5;
+  --color-on-tertiary-fixed-variant: #604700;
+  --color-primary-container: #91f78e;
+  --color-secondary-container: #a6d7ff;
+  --color-surface-dim: #ffc8b5;
+
+  --radius: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+
+  --font-headline: "Noto Sans SC", sans-serif;
+  --font-body: "Noto Sans SC", sans-serif;
+  --font-label: "Noto Sans SC", sans-serif;
+}
+
+@layer utilities {
+  .diffused-shadow {
+    box-shadow: 0 12px 32px rgba(68, 39, 28, 0.06);
+  }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+.icon-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+  min-height: max(884px, 100dvh);
+}
